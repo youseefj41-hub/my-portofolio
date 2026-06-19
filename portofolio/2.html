@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Socials | YOUSEEFDEV</title>
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:#0a0a0a;
+    font-family:Arial,sans-serif;
+    color:white;
+    min-height:100vh;
+}
+
+header{
+    text-align:center;
+    padding:30px;
+    border-bottom:2px solid #39ff14;
+}
+
+header h1{
+    color:#39ff14;
+    font-size:40px;
+}
+
+header p{
+    color:white;
+}
+
+.container{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+.socials{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#111;
+    border:2px solid #39ff14;
+    border-radius:20px;
+    padding:25px;
+    text-align:center;
+    transition:0.3s;
+    min-height:220px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 25px #39ff14;
+}
+
+.card i{
+    font-size:55px;
+    color:#39ff14;
+    margin-bottom:15px;
+}
+
+.card h2{
+    margin-bottom:10px;
+    color:#39ff14;
+}
+
+.card a{
+    color:white;
+    text-decoration:none;
+    font-size:15px;
+
+    word-wrap:break-word;
+    overflow-wrap:break-word;
+    max-width:100%;
+}
+
+.back-btn{
+    display:block;
+    width:220px;
+    margin:40px auto;
+    text-align:center;
+    text-decoration:none;
+
+    background:#39ff14;
+    color:black;
+
+    padding:15px;
+    border-radius:12px;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.back-btn:hover{
+    box-shadow:0 0 20px #39ff14;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>My Socials</h1>
+    <p>Connect With Me</p>
+</header>
+
+<div class="container">
+
+<div class="socials">
+
+    <div class="card">
+        <i class="fab fa-facebook"></i>
+        <h2>Facebook</h2>
+        <a href="#">facebook.com/YOUSEEFDEV</a>
+    </div>
+
+    <div class="card">
+        <i class="fab fa-instagram"></i>
+        <h2>Instagram</h2>
+        <a href="#">instagram.com/YOUSEEFDEV</a>
+    </div>
+
+    <div class="card">
+        <i class="fab fa-whatsapp"></i>
+        <h2>WhatsApp</h2>
+        <a href="https://wa.me/201000000000">
+            Chat With Me
+        </a>
+    </div>
+
+    <div class="card">
+        <i class="fab fa-github"></i>
+        <h2>GitHub</h2>
+        <a href="#">github.com/YOUSEEFDEV</a>
+    </div>
+
+    <div class="card">
+        <i class="fab fa-youtube"></i>
+        <h2>YouTube</h2>
+        <a href="#">youtube.com/@YOUSEEFDEV</a>
+    </div>
+
+    <div class="card">
+        <i class="fas fa-envelope"></i>
+        <h2>Email</h2>
+        <a href="mailto:youseefdev@gmail.com">
+            youseefdev@gmail.com
+        </a>
+    </div>
+
+</div>
+
+<a href="index.html" class="back-btn">
+    ⬅ Back Home
+</a>
+
+</div>
+
+</body>
+</html>
